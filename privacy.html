@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spin Birds - Privacy Policy</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Navbar override — solid, not absolute */
+        .navbar {
+            position: relative;
+            background: var(--levels-bg);
+        }
+
+        /* ── Page Shell ── */
+        body {
+            background-color: #f0ede6;
+        }
+
+        .privacy-hero {
+            background: linear-gradient(135deg, #223520 0%, #3a5c2e 60%, #223520 100%);
+            padding: 4rem 5% 7rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Decorative leaf blobs */
+        .privacy-hero::before,
+        .privacy-hero::after {
+            content: '';
+            position: absolute;
+            border-radius: 50%;
+            opacity: 0.08;
+            background: var(--primary-color);
+        }
+        .privacy-hero::before {
+            width: 400px; height: 400px;
+            top: -100px; left: -100px;
+        }
+        .privacy-hero::after {
+            width: 300px; height: 300px;
+            bottom: -80px; right: -60px;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(255,255,255,0.1);
+            border: 1px solid rgba(255,255,255,0.2);
+            color: var(--secondary-color);
+            font-size: 0.85rem;
+            font-weight: 600;
+            padding: 0.4rem 1rem;
+            border-radius: 30px;
+            margin-bottom: 1.2rem;
+            backdrop-filter: blur(5px);
+        }
+
+        .privacy-hero h1 {
+            font-size: 3rem;
+            color: #fff;
+            text-shadow: 2px 2px 0 rgba(0,0,0,0.3);
+            margin-bottom: 0.5rem;
+        }
+
+        .privacy-hero p {
+            color: rgba(255,255,255,0.55);
+            font-size: 0.9rem;
+        }
+
+        /* Floating icons in hero */
+        .hero-icons {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-top: 2rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-icon-chip {
+            background: rgba(255,255,255,0.12);
+            border: 1px solid rgba(255,255,255,0.18);
+            border-radius: 50px;
+            padding: 0.5rem 1.1rem;
+            color: rgba(255,255,255,0.8);
+            font-size: 0.82rem;
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+            backdrop-filter: blur(8px);
+        }
+
+        .hero-icon-chip i {
+            color: var(--secondary-color);
+        }
+
+        /* ── Main Card ── */
+        .privacy-body {
+            max-width: 780px;
+            margin: -3.5rem auto 0;
+            padding: 0 5% 4rem;
+            position: relative;
+            z-index: 10;
+        }
+
+        .privacy-main-card {
+            background: #fff;
+            border-radius: 24px;
+            box-shadow: 0 20px 60px rgba(34,53,32,0.18);
+            overflow: hidden;
+        }
+
+        /* App Description banner inside card */
+        .app-banner {
+            background: linear-gradient(135deg, #223520, #3a5c2e);
+            padding: 2rem 2.5rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .app-banner::after {
+            content: '🐦';
+            position: absolute;
+            right: 2rem;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 5rem;
+            opacity: 0.15;
+        }
+
+        .app-banner h2 {
+            color: var(--secondary-color);
+            font-size: 1.3rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .app-banner p {
+            color: rgba(255,255,255,0.75);
+            font-size: 0.9rem;
+            line-height: 1.7;
+            max-width: 85%;
+        }
+
+        .app-banner .cta-line {
+            margin-top: 1rem;
+            display: inline-block;
+            background: var(--secondary-color);
+            color: #333;
+            font-weight: 700;
+            font-size: 0.85rem;
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+        }
+
+        /* Card body padding */
+        .card-body {
+            padding: 2.5rem;
+        }
+
+        /* How to Play / Features grid */
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .info-block {
+            background: #f5f2ea;
+            border-radius: 16px;
+            padding: 1.5rem;
+        }
+
+        .info-block h3 {
+            font-size: 1rem;
+            color: #4a2c11;
+            margin-bottom: 0.8rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .info-block ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .info-block ul li {
+            font-size: 0.85rem;
+            color: #555;
+            line-height: 1.8;
+            padding-left: 1rem;
+            position: relative;
+        }
+
+        .info-block ul li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--primary-color);
+        }
+
+        /* ── Policy Sections ── */
+        .policy-sections {
+            padding: 0 2.5rem 2.5rem;
+        }
+
+        .policy-block {
+            border-radius: 16px;
+            padding: 1.5rem 1.8rem;
+            margin-bottom: 1.2rem;
+            border-left: 4px solid var(--primary-color);
+            background: #fdfbf7;
+            transition: box-shadow 0.3s;
+        }
+
+        .policy-block:hover {
+            box-shadow: 0 6px 20px rgba(140,198,63,0.15);
+        }
+
+        .policy-block-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .policy-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #8cc63f, #5a9e1b);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 1.1rem;
+            flex-shrink: 0;
+        }
+
+        .policy-block h2 {
+            font-size: 1.1rem;
+            color: #4a2c11;
+        }
+
+        .policy-block p {
+            color: #666;
+            font-size: 0.9rem;
+            line-height: 1.7;
+            margin-bottom: 0.5rem;
+        }
+
+        .policy-block p:last-child { margin-bottom: 0; }
+
+        .policy-block strong { color: #333; }
+
+        .tag-green {
+            display: inline-block;
+            background: #dcedc8;
+            color: #3a6b10;
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 0.2rem 0.7rem;
+            border-radius: 20px;
+            margin-bottom: 0.6rem;
+        }
+
+        .policy-block a {
+            color: var(--primary-color);
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .policy-block a:hover { text-decoration: underline; }
+
+        /* ── Return Button ── */
+        .return-wrap {
+            text-align: center;
+            padding: 0 2.5rem 2.5rem;
+        }
+
+        .return-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            background: linear-gradient(135deg, #8cc63f, #5a9e1b);
+            color: #fff;
+            font-family: var(--font-main);
+            font-weight: 700;
+            font-size: 1rem;
+            padding: 0.9rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            box-shadow: 0 6px 20px rgba(140,198,63,0.4);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .return-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 28px rgba(140,198,63,0.5);
+        }
+
+        /* ── Footer ── */
+        .privacy-footer {
+            background-color: var(--dark-bg);
+            color: #777;
+            text-align: center;
+            padding: 1.5rem 5%;
+            font-size: 0.82rem;
+            line-height: 1.9;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .privacy-hero h1 { font-size: 2.2rem; }
+            .hero-icons { flex-wrap: wrap; }
+            .info-grid { grid-template-columns: 1fr; }
+            .card-body, .policy-sections, .return-wrap { padding-left: 1.5rem; padding-right: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-text">SPIN BIRDS</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="privacy.html" class="active">PRIVACY POLICY</a></li>
+        </ul>
+        <a href="index.html#cta" class="download-btn"><i class="fas fa-download"></i> DOWNLOAD NOW</a>
+    </nav>
+
+    <!-- Hero Banner -->
+    <div class="privacy-hero">
+        <h1>Privacy Policy</h1>
+        <p>Last Updated : June 28, 2026</p>
+        <div class="hero-icons">
+            <div class="hero-icon-chip"><i class="fas fa-lock"></i> No Data Sold</div>
+            <div class="hero-icon-chip"><i class="fas fa-child"></i> Child Safe</div>
+            <div class="hero-icon-chip"><i class="fas fa-wifi-slash"></i> 100% Offline</div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="privacy-body">
+        <div class="privacy-main-card">
+
+            <!-- App Banner -->
+            <div class="app-banner">
+                <h2>🐦 Welcome to Spin Birds!</h2>
+                <p>Step into the enchanted forest where YOU control the tree! Spin, swipe, and sort the birds by color as you navigate through increasingly tricky branch arrangements. Sort perfectly, survive the longest, and unlock exciting new colorful birds at the end of each level!</p>
+            </div>
+
+            <!-- Info Grid -->
+            <div class="card-body">
+                <div class="info-grid">
+                    <div class="info-block">
+                        <h3>🎮 How to Play</h3>
+                        <ul>
+                            <li>Spin the tree to reposition birds</li>
+                            <li>Swipe birds to the correct branch</li>
+                            <li>Match 3 of the same color to collect</li>
+                            <li>Unlock new birds as you progress</li>
+                        </ul>
+                    </div>
+                    <div class="info-block">
+                        <h3>🌟 Why You'll Love It</h3>
+                        <ul>
+                            <li>Fast-paced, addictive puzzle gameplay</li>
+                            <li>Hundreds of colorful birds to unlock</li>
+                            <li>100% Offline — no WiFi needed</li>
+                            <li>Progressive challenges & endless fun</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Policy Blocks -->
+            <div class="policy-sections">
+
+                <div class="policy-block">
+                    <div class="policy-block-header">
+                        <div class="policy-icon"><i class="fas fa-database"></i></div>
+                        <h2>Collecting &amp; Using Your Personal Data</h2>
+                    </div>
+                    <span class="tag-green">Data Sharing</span>
+                    <p>We <strong>do not sell, share, or trade your personal data</strong> with any third parties.</p>
+                    <p><strong>Permissions :</strong> No permissions are required by our application.</p>
+                </div>
+
+                <div class="policy-block">
+                    <div class="policy-block-header">
+                        <div class="policy-icon"><i class="fas fa-child"></i></div>
+                        <h2>Children's Privacy</h2>
+                    </div>
+                    <p>Our application does not address anyone under the age of 13. We do not collect any personal information from children through our application.</p>
+                </div>
+
+                <div class="policy-block">
+                    <div class="policy-block-header">
+                        <div class="policy-icon"><i class="fas fa-envelope"></i></div>
+                        <h2>Contact Us</h2>
+                    </div>
+                    <p>If you have any questions about this Privacy Policy, feel free to reach out at: <a href="mailto:kaliosstudio.dev@gmail.com">kaliosstudio.dev@gmail.com</a></p>
+                </div>
+
+            </div>
+
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="privacy-footer">
+        <p>We may update our privacy policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page.</p>
+        <p>Spin Birds &copy; 2026. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
